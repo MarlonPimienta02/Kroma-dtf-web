@@ -1,0 +1,6 @@
+{
+  "name": "Kroma DTF — Estampados por Encargo",
+  "description": "Camisetas y prendas estampadas en DTF por encargo desde una sola unidad en Bogotá, Colombia. Envíos a todo el país.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
